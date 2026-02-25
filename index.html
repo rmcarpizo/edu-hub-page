@@ -4,97 +4,132 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SciTech Hub</title>
-
-  <!-- Bootstrap 5 CDN -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  <!-- Custom CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <!-- NAVBAR -->
-  <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-light">
     <div class="container">
-      <a class="navbar-brand" href="#home">🔬 SciTech Hub</a>
+      <a class="navbar-brand" href="#home">
+        <span class="brand-dot"></span>SciTech Hub
+      </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse justify-content-end" id="navMenu">
-        <ul class="navbar-nav">
+        <ul class="navbar-nav align-items-center gap-1">
           <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="#categories-section">Categories</a></li>
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-2"><a class="nav-link nav-cta" href="#contact">Contact</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <!-- HOME SECTION -->
+  <!-- HOME -->
   <section id="home">
 
     <!-- INTRODUCTION -->
     <div id="introduction">
       <div class="container">
-        <div class="row align-items-center">
+        <div class="row align-items-center g-5">
           <div class="col-lg-6">
-            <span class="intro-tag">Free Learning Resources</span>
-            <h1 class="intro-title">Explore Science &amp; Technology</h1>
-            <p class="intro-desc">Your go-to hub for curated science and technology resources. From AI and coding to biology and space — learn anything, anytime, for free.</p>
+            <span class="eyebrow">Free Learning Resources</span>
+            <h1 class="hero-title">Learn <em>Science</em> &amp;<br>Technology, Free.</h1>
+            <p class="hero-body">A curated hub of the best science and technology learning resources — from AI and coding to biology and space exploration.</p>
             <div class="d-flex gap-3 flex-wrap">
-              <a href="#categories-section" class="btn-primary-custom">Browse Resources</a>
-              <a href="#about" class="btn-outline-custom">Learn More</a>
+              <a href="#categories-section" class="btn-solid">Browse Resources</a>
+              <a href="#about" class="btn-ghost">Our Mission</a>
+            </div>
+            <div class="stats-row">
+              <div class="stat-item">
+                <h4>500+</h4>
+                <p>Resources</p>
+              </div>
+              <div class="stat-item">
+                <h4>8</h4>
+                <p>Categories</p>
+              </div>
+              <div class="stat-item">
+                <h4>10k+</h4>
+                <p>Monthly Learners</p>
+              </div>
             </div>
           </div>
-          <div class="col-lg-6 text-center mt-4 mt-lg-0">
-            <div class="hero-graphic">
-              <span>🚀</span>
-              <span>🧬</span>
-              <span>💻</span>
-              <span>🔭</span>
-              <span>⚗️</span>
-              <span>🤖</span>
+          <div class="col-lg-6">
+            <div class="hero-grid">
+              <div class="hero-tile">
+                <div class="hero-tile-icon">🤖</div>
+                <div class="hero-tile-label">AI</div>
+              </div>
+              <div class="hero-tile">
+                <div class="hero-tile-icon">🧬</div>
+                <div class="hero-tile-label">Biology</div>
+              </div>
+              <div class="hero-tile">
+                <div class="hero-tile-icon">💻</div>
+                <div class="hero-tile-label">Coding</div>
+              </div>
+              <div class="hero-tile">
+                <div class="hero-tile-icon">🔭</div>
+                <div class="hero-tile-label">Space</div>
+              </div>
+              <div class="hero-tile">
+                <div class="hero-tile-icon">⚗️</div>
+                <div class="hero-tile-label">Chemistry</div>
+              </div>
+              <div class="hero-tile">
+                <div class="hero-tile-icon">⚡</div>
+                <div class="hero-tile-label">Physics</div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- FEATURED SECTION -->
+    <!-- FEATURED -->
     <div id="featured">
       <div class="container">
-        <h2 class="sub-title text-center">Featured This Week</h2>
-        <p class="sub-desc text-center mx-auto mb-5">Hand-picked resources our community loves right now.</p>
-        <div class="row g-4">
+        <div class="d-flex justify-content-between align-items-end mb-4 flex-wrap gap-3">
+          <div>
+            <p class="section-label">Handpicked</p>
+            <h2 class="section-heading">Featured This Week</h2>
+            <p class="section-sub">Resources our community is reading and watching right now.</p>
+          </div>
+          <a href="#categories-section" class="btn-ghost" style="white-space:nowrap;">View All →</a>
+        </div>
+        <div class="row g-3">
           <div class="col-md-4">
-            <div class="featured-card">
-              <div class="featured-icon">🤖</div>
-              <span class="featured-tag">AI & Machine Learning</span>
+            <div class="fcard">
+              <div class="fcard-icon">🤖</div>
+              <p class="fcard-cat">AI &amp; Machine Learning</p>
               <h5>Introduction to Neural Networks</h5>
-              <p>Understand how neural networks work from scratch with this beginner-friendly guide.</p>
-              <a href="#resources" class="link-arrow">Read More →</a>
+              <p>Understand how neural networks work from scratch with this beginner-friendly visual guide.</p>
+              <a href="#resources" class="read-link">Read more <span>→</span></a>
             </div>
           </div>
           <div class="col-md-4">
-            <div class="featured-card featured-card--highlight">
-              <div class="featured-icon">🧬</div>
-              <span class="featured-tag">Biology</span>
+            <div class="fcard fcard--accent">
+              <div class="fcard-icon">🧬</div>
+              <p class="fcard-cat">Biology</p>
               <h5>CRISPR Gene Editing Explained</h5>
-              <p>A visual breakdown of how CRISPR-Cas9 technology is revolutionizing medicine.</p>
-              <a href="#resources" class="link-arrow">Read More →</a>
+              <p>A visual breakdown of how CRISPR-Cas9 is quietly revolutionizing medicine and genetics.</p>
+              <a href="#resources" class="read-link">Read more <span>→</span></a>
             </div>
           </div>
           <div class="col-md-4">
-            <div class="featured-card">
-              <div class="featured-icon">🔭</div>
-              <span class="featured-tag">Space Science</span>
-              <h5>James Webb Telescope Discoveries</h5>
-              <p>Explore the latest images and findings from the most powerful space telescope ever built.</p>
-              <a href="#resources" class="link-arrow">Read More →</a>
+            <div class="fcard">
+              <div class="fcard-icon">🔭</div>
+              <p class="fcard-cat">Space Science</p>
+              <h5>James Webb Telescope's Latest Finds</h5>
+              <p>The latest images and findings from the most powerful space telescope ever launched.</p>
+              <a href="#resources" class="read-link">Read more <span>→</span></a>
             </div>
           </div>
         </div>
@@ -106,164 +141,126 @@
   <!-- CATEGORIES SECTION -->
   <section id="categories-section">
     <div class="container">
-      <h2 class="sub-title text-center">Browse by Category</h2>
-      <p class="sub-desc text-center mx-auto mb-5">Find resources across all major science and technology fields.</p>
+      <div class="mb-5">
+        <p class="section-label">Explore</p>
+        <h2 class="section-heading">Browse by Category</h2>
+        <p class="section-sub">Find resources across all major science and technology disciplines.</p>
+      </div>
 
-      <!-- CATEGORY LISTINGS -->
-      <div id="categories" class="row g-3 mb-5">
-        <div class="col-6 col-md-3">
-          <a href="#resources" class="category-pill">💻 Coding</a>
-        </div>
-        <div class="col-6 col-md-3">
-          <a href="#resources" class="category-pill">🤖 Artificial Intelligence</a>
-        </div>
-        <div class="col-6 col-md-3">
-          <a href="#resources" class="category-pill">🧬 Biology</a>
-        </div>
-        <div class="col-6 col-md-3">
-          <a href="#resources" class="category-pill">🔭 Space Science</a>
-        </div>
-        <div class="col-6 col-md-3">
-          <a href="#resources" class="category-pill">⚗️ Chemistry</a>
-        </div>
-        <div class="col-6 col-md-3">
-          <a href="#resources" class="category-pill">⚡ Physics</a>
-        </div>
-        <div class="col-6 col-md-3">
-          <a href="#resources" class="category-pill">🌍 Environmental Science</a>
-        </div>
-        <div class="col-6 col-md-3">
-          <a href="#resources" class="category-pill">🔐 Cybersecurity</a>
-        </div>
+      <!-- CATEGORIES -->
+      <div id="categories">
+        <a href="#resources" class="cat-tag">💻 Coding</a>
+        <a href="#resources" class="cat-tag">🤖 Artificial Intelligence</a>
+        <a href="#resources" class="cat-tag">🧬 Biology</a>
+        <a href="#resources" class="cat-tag">🔭 Space Science</a>
+        <a href="#resources" class="cat-tag">⚗️ Chemistry</a>
+        <a href="#resources" class="cat-tag">⚡ Physics</a>
+        <a href="#resources" class="cat-tag">🌍 Environmental Science</a>
+        <a href="#resources" class="cat-tag">🔐 Cybersecurity</a>
       </div>
 
       <!-- SAMPLE RESOURCES -->
-      <h3 class="sub-title mb-4" id="resources">Sample Resources</h3>
-      <div class="row g-4">
+      <div class="mt-5">
+        <p class="section-label mb-2">Top Picks</p>
+        <h3 class="section-heading mb-4" id="resources">Sample Resources</h3>
+        <div class="resource-row">
 
-        <div class="col-md-6">
-          <div class="resource-card">
-            <div class="d-flex align-items-start gap-3">
-              <div class="resource-icon">💻</div>
-              <div>
-                <span class="resource-type">Article</span>
-                <h5>Python for Beginners: Complete Guide</h5>
-                <p>Start your coding journey with Python — the most beginner-friendly programming language in the world.</p>
-                <a href="#categories-section" class="link-arrow">View Resource →</a>
-              </div>
+          <a href="#categories-section" class="resource-item">
+            <span class="res-badge badge-article">Article</span>
+            <div class="res-content">
+              <h6>Python for Beginners: Complete Guide</h6>
+              <p>Start your coding journey with Python — the most beginner-friendly language in the world.</p>
             </div>
-          </div>
-        </div>
+            <span class="res-arrow">→</span>
+          </a>
 
-        <div class="col-md-6">
-          <div class="resource-card">
-            <div class="d-flex align-items-start gap-3">
-              <div class="resource-icon">🤖</div>
-              <div>
-                <span class="resource-type">Video Series</span>
-                <h5>Machine Learning Crash Course</h5>
-                <p>Google's free, fast-paced introduction to machine learning with TensorFlow concepts and real examples.</p>
-                <a href="#categories-section" class="link-arrow">View Resource →</a>
-              </div>
+          <a href="#categories-section" class="resource-item">
+            <span class="res-badge badge-video">Video</span>
+            <div class="res-content">
+              <h6>Machine Learning Crash Course</h6>
+              <p>Google's free, fast-paced introduction to machine learning with real-world examples.</p>
             </div>
-          </div>
-        </div>
+            <span class="res-arrow">→</span>
+          </a>
 
-        <div class="col-md-6">
-          <div class="resource-card">
-            <div class="d-flex align-items-start gap-3">
-              <div class="resource-icon">🧬</div>
-              <div>
-                <span class="resource-type">Interactive</span>
-                <h5>DNA Structure Explorer</h5>
-                <p>An interactive 3D tool for exploring DNA double helix structure and how genetic information is stored.</p>
-                <a href="#categories-section" class="link-arrow">View Resource →</a>
-              </div>
+          <a href="#categories-section" class="resource-item">
+            <span class="res-badge badge-interactive">Interactive</span>
+            <div class="res-content">
+              <h6>DNA Structure Explorer</h6>
+              <p>An interactive 3D tool for exploring DNA double helix structure and genetic storage.</p>
             </div>
-          </div>
-        </div>
+            <span class="res-arrow">→</span>
+          </a>
 
-        <div class="col-md-6">
-          <div class="resource-card">
-            <div class="d-flex align-items-start gap-3">
-              <div class="resource-icon">🔭</div>
-              <div>
-                <span class="resource-type">Research Paper</span>
-                <h5>Exoplanet Discovery Methods</h5>
-                <p>Learn the transit method, radial velocity, and direct imaging techniques used by astronomers today.</p>
-                <a href="#categories-section" class="link-arrow">View Resource →</a>
-              </div>
+          <a href="#categories-section" class="resource-item">
+            <span class="res-badge badge-paper">Research</span>
+            <div class="res-content">
+              <h6>Exoplanet Discovery Methods</h6>
+              <p>Learn the transit method, radial velocity, and direct imaging used by astronomers today.</p>
             </div>
-          </div>
-        </div>
+            <span class="res-arrow">→</span>
+          </a>
 
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT SECTION -->
+  <!-- ABOUT -->
   <section id="about">
     <div class="container">
 
-      <!-- MISSION STATEMENT -->
-      <div id="mission" class="row align-items-center g-5 mb-5">
+      <!-- MISSION -->
+      <div id="mission" class="row g-5 align-items-start mb-0">
         <div class="col-lg-6">
-          <span class="intro-tag">Our Mission</span>
-          <h2 class="sub-title">Making Science &amp; Tech Education Accessible to Everyone</h2>
-          <p class="sub-desc">SciTech Hub was built with one goal — to remove the barriers between curious minds and quality science and technology education. We believe great learning resources should be free, organized, and easy to find.</p>
-          <ul class="mission-list">
-            <li>✅ 100% free resources, always</li>
-            <li>✅ Curated by educators and professionals</li>
-            <li>✅ Updated weekly with new content</li>
-            <li>✅ Beginner to advanced levels covered</li>
+          <span class="eyebrow">Why We Exist</span>
+          <h2 class="mission-heading section-heading mt-3">Making science &amp; tech education accessible to <em>everyone.</em></h2>
+          <p class="mission-body">SciTech Hub was built with one goal — to remove the barriers between curious minds and quality learning. Great resources should be free, organized, and easy to find.</p>
+          <ul class="check-list">
+            <li>100% free resources, always</li>
+            <li>Curated by educators and professionals</li>
+            <li>Updated weekly with new content</li>
+            <li>Beginner to advanced levels covered</li>
           </ul>
         </div>
         <div class="col-lg-6">
-          <div class="row g-3">
-            <div class="col-6">
-              <div class="stat-card">
-                <h3>500+</h3>
-                <p>Resources Available</p>
-              </div>
+          <div class="stat-grid">
+            <div class="stat-box">
+              <span class="num">500+</span>
+              <span class="lbl">Resources Available</span>
             </div>
-            <div class="col-6">
-              <div class="stat-card">
-                <h3>8</h3>
-                <p>Science Categories</p>
-              </div>
+            <div class="stat-box">
+              <span class="num">8</span>
+              <span class="lbl">Science Categories</span>
             </div>
-            <div class="col-6">
-              <div class="stat-card">
-                <h3>10k+</h3>
-                <p>Monthly Learners</p>
-              </div>
+            <div class="stat-box">
+              <span class="num">10k+</span>
+              <span class="lbl">Monthly Learners</span>
             </div>
-            <div class="col-6">
-              <div class="stat-card">
-                <h3>100%</h3>
-                <p>Free Forever</p>
-              </div>
+            <div class="stat-box">
+              <span class="num">100%</span>
+              <span class="lbl">Free Forever</span>
             </div>
           </div>
         </div>
       </div>
 
       <!-- CONTACT -->
-      <div id="contact" class="contact-box">
-        <div class="row align-items-center">
-          <div class="col-lg-7">
-            <h3>Get in Touch</h3>
-            <p>Have a resource to suggest? Want to partner with us? We'd love to hear from you.</p>
-            <div class="contact-details">
-              <span>📧 hello@scitechhub.com</span>
+      <div id="contact">
+        <h2 class="contact-title section-heading">Get in Touch</h2>
+        <p class="contact-sub">Have a resource to suggest or want to partner with us? We'd love to hear from you.</p>
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="contact-meta">
+              <span>📧 <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7d15181111123d0e1e1409181e1515081f531e1210">[email&#160;protected]</a></span>
               <span>📍 Manila, Philippines</span>
               <span>🌐 www.scitechhub.com</span>
             </div>
           </div>
-          <div class="col-lg-5 mt-4 mt-lg-0">
-            <input type="email" class="form-control contact-input mb-2" placeholder="Your email address" />
-            <textarea class="form-control contact-input mb-3" rows="3" placeholder="Your message"></textarea>
-            <a href="#contact" class="btn-primary-custom d-inline-block">Send Message</a>
+          <div class="col-lg-7">
+            <input type="email" class="field" placeholder="Your email address" />
+            <textarea class="field" rows="3" placeholder="Your message"></textarea>
+            <a href="#contact" class="btn-solid">Send Message</a>
           </div>
         </div>
       </div>
@@ -273,33 +270,27 @@
 
   <!-- FOOTER -->
   <footer>
-    <div class="container text-center">
-      <p class="footer-brand">🔬 SciTech Hub</p>
-      <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#categories-section">Categories</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+    <div class="container">
+      <div class="row align-items-center justify-content-between g-3">
+        <div class="col-md-4">
+          <div class="footer-brand"><span class="brand-dot"></span>SciTech Hub</div>
+          <p class="footer-tagline">Free science &amp; tech education for everyone.</p>
+        </div>
+        <div class="col-md-5">
+          <div class="footer-links justify-content-md-end">
+            <a href="#home">Home</a>
+            <a href="#categories-section">Categories</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </div>
       </div>
-      <p class="footer-copy">© 2025 SciTech Hub. All rights reserved.</p>
+      <hr class="footer-divider" />
+      <p class="footer-copy text-center">© 2025 SciTech Hub. All rights reserved.</p>
     </div>
   </footer>
 
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-  <!-- Smooth Scroll SPA -->
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function(e) {
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-          e.preventDefault();
-          target.scrollIntoView({ behavior: 'smooth' });
-        }
-      });
-    });
-  </script>
-
-</body>
-</html>
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEv
